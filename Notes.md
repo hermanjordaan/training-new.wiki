@@ -1,0 +1,4 @@
+- Tools used
+- Notes about markup
+- Issues encountered
+- Things to improve
