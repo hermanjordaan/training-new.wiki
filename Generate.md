@@ -4,7 +4,7 @@
 
 In the same folder as the text document, run the following:
 ```
-$ asciidoctor -T ~/training-new/tools/asciidoctor-reveal.js/templates/slim file.txt
+$ asciidoctor -T ../../tools/asciidoctor-reveal.js/templates/slim file.txt
 ```
 
 This will generate an HTML file with the slideshow. When you run the slideshow, the `reveal.js` folder needs to be in the same folder as this file.
